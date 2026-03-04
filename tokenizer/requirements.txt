@@ -1,0 +1,15 @@
+# TmpAi Tokenizer Requirements
+
+# Core requirements
+# No external dependencies for core functionality
+
+# Optional dependencies
+# torch>=2.0.0  # For PyTorch integration
+# tensorflow>=2.12.0  # For TensorFlow integration
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
